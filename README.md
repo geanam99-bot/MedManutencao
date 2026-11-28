@@ -6,9 +6,8 @@ Aplicativo Android nativo para controle de manutenção preventiva de equipament
 Catálogo de Projetos Integradores de Extensão & Impacto Social — tema 07: Manutenção Preventiva de Equipamentos de Saúde.
 
 ## Integrantes
-- Integrante 1: [preencher nome completo]
-- Integrante 2: [preencher nome completo]
-- Integrante 3: [preencher nome completo]
+- Integrante 1: Murilo Amaral
+- Integrante 2: Geana Nunes
 
 ## Funcionalidades implementadas no MVP
 - Cadastro, listagem, edição e exclusão de equipamentos.
